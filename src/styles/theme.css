@@ -1,0 +1,104 @@
+:root {
+  color-scheme: dark;
+  font-family: "Inter Variable", "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --color-void: #050609;
+  --color-deep: #0a0d14;
+  --color-panel: #101620;
+  --color-lime: #b6ff45;
+  --color-cyan: #00e5ff;
+  --color-purple: #9d4edd;
+  --color-text: #f5f7fa;
+  --color-muted: #9ca3af;
+  --color-line: rgb(245 247 250 / 12%);
+  --color-surface: #050609;
+  --color-surface-raised: #0a0d14;
+  --color-panel-glass: rgb(16 22 32 / 78%);
+  --color-border-glass: rgb(245 247 250 / 14%);
+  --color-shadow: rgb(0 0 0 / 48%);
+  --color-accent-text: #b6ff45;
+  --color-on-accent: #10130b;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 180ms;
+  --duration-ui: 280ms;
+  --duration-slow: 480ms;
+  --font-display: "Space Grotesk Variable", "Inter Variable", "Segoe UI", sans-serif;
+  --font-body: "Inter Variable", "Segoe UI", sans-serif;
+  --font-tech: "Orbitron", "Arial", sans-serif;
+  --content-width: 72rem;
+  --page-gutter: clamp(1.25rem, 5vw, 5rem);
+
+  background: var(--color-void);
+  color: var(--color-text);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --color-void: #f5f7fa;
+  --color-deep: #ffffff;
+  --color-panel: #ffffff;
+  --color-text: #0a0d14;
+  --color-muted: #4b5563;
+  --color-line: rgb(10 13 20 / 14%);
+  --color-surface: #f5f7fa;
+  --color-surface-raised: #ffffff;
+  --color-panel-glass: rgb(255 255 255 / 82%);
+  --color-border-glass: rgb(10 13 20 / 12%);
+  --color-shadow: rgb(10 13 20 / 16%);
+  --color-accent-text: #277000;
+  --color-on-accent: #0a0d14;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--color-void);
+}
+
+html,
+body,
+.site-header,
+.site-footer,
+.button-quiet,
+.button-cv,
+.glass-card {
+  transition: background-color var(--duration-ui) ease, color var(--duration-ui) ease, border-color var(--duration-ui) ease;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  color: var(--color-void);
+  background: var(--color-lime);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-lime);
+  outline-offset: 4px;
+}
+

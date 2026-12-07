@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#050609" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("wali-theme");
+          const system = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          document.documentElement.dataset.theme = saved === "light" || saved === "dark" ? saved : system;
+        } catch {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("wali-theme");
+          const system = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          document.documentElement.dataset.theme = saved === "light" || saved === "dark" ? saved : system;
+        } catch {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <meta
+      name="description"
+      content="The personal digital universe of Wali Hassan, AI-assisted software developer and full-stack developer."
+    />
+    <meta name="author" content="Wali Hassan" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Wali Hassan — Digital Universe" />
+    <meta
+      property="og:description"
+      content="AI-assisted software developer and full-stack developer. Projects, Android apps and CV."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Wali Hassan — Digital Universe" />
+    <title>Wali Hassan — Digital Universe</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This website needs JavaScript. Please enable it to view Wali Hassan’s Digital Universe.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
