@@ -8,8 +8,15 @@ import { NotFoundPage } from "./NotFoundPage";
 import { publicUrl } from "../lib/publicUrl";
 
 const permissionLabels: Record<string, string> = {
+  "android.permission.INTERNET": "Access the internet",
+  "android.permission.ACCESS_NETWORK_STATE": "Check network connectivity",
   "android.permission.RECORD_AUDIO": "Record audio (microphone)",
   "android.permission.POST_NOTIFICATIONS": "Show notifications",
+  "android.permission.USE_BIOMETRIC": "Use biometric authentication",
+  "android.permission.USE_FINGERPRINT": "Use fingerprint authentication",
+  "com.google.android.providers.gsf.permission.READ_GSERVICES": "Read Google services settings",
+  "android.permission.WAKE_LOCK": "Keep the device awake",
+  "android.permission.RECEIVE_BOOT_COMPLETED": "Run after the device starts",
   "android.permission.VIBRATE": "Use vibration",
   "android.permission.FOREGROUND_SERVICE": "Run foreground services",
   "android.permission.FOREGROUND_SERVICE_SPECIAL_USE": "Run special-use foreground services",

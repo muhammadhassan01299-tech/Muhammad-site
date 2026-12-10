@@ -108,6 +108,12 @@ export const appContent: ContentRow<AppData>[] = [
     data: { version: "1.0", version_code: 1, package_id: "com.aistudio.walistopwatch.kxwmzn", file_name: "walistop_watch.apk", original_file_name: "walistop_watch.apk", file_path: "/apks/walistop_watch.apk", icon_path: "/images/apps/walistop_watch.png", file_bytes: 19087600, sha256: "4183C374AC7530BB3CA7EEC27427557D7A91FF5AC480E48142C2B92A110BFD60", category: "Utilities", build_type: "Debug", min_sdk: 24, target_sdk: 36, permissions: ["android.permission.POST_NOTIFICATIONS", "android.permission.VIBRATE", "android.permission.FOREGROUND_SERVICE", "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"], signing: "An APK signing block is present. The certificate was not inspected.", source: "Original APK supplied by the owner (file name walistop_watch.apk). Package, version, SDK levels, debug flag and permissions were read from its AndroidManifest.xml; its SHA-256 matches the owner's original file." },
     published: true, sort_order: 3,
   },
+  {
+    collection: "apps", slug: "student-app", title: "Student-App",
+    description: "Manage students, classes, exams, fees, attendance and performance analytics with smart offline and cloud support.",
+    data: { version: "1.0", version_code: 1, package_id: "com.aistudio.classcalculator.xkqpzm", file_name: "student-app.apk", original_file_name: "student-app.apk", file_path: "/apks/student-app.apk", icon_path: "/images/apps/student-app.png", file_bytes: 31396100, sha256: "64678CC79C0D4F9024FE68DC53B9B9CD10B8F29942A1209386AB59AB5A938356", category: "Education", build_type: "Debug", min_sdk: 24, target_sdk: 36, permissions: ["android.permission.INTERNET", "android.permission.ACCESS_NETWORK_STATE", "android.permission.POST_NOTIFICATIONS", "android.permission.USE_BIOMETRIC", "android.permission.USE_FINGERPRINT", "com.google.android.providers.gsf.permission.READ_GSERVICES", "android.permission.WAKE_LOCK", "android.permission.RECEIVE_BOOT_COMPLETED", "android.permission.FOREGROUND_SERVICE"], signing: "An APK signing block is present. The certificate was not inspected.", source: "Original APK supplied by the owner (file name student-app.apk). Package, version, SDK levels, debug flag and permissions were read from its AndroidManifest.xml; its SHA-256 matches the owner's original file." },
+    published: true, sort_order: 4,
+  },
 ];
 
 export const resumeContent: ContentRow<ResumeData>[] = [
